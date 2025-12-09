@@ -1,0 +1,14 @@
+{
+  "id": 5,
+  "title": "Buffer Overflow Basics",
+  "description": "Understand how buffer overflows occur and how they can be exploited to gain unauthorized access.",
+  "difficulty": "Intermediate",
+  "tags": ["Buffer Overflow", "Memory Security", "C/C++"],
+  "content": {
+    "introduction": "Buffer overflow occurs when a program writes more data to a buffer than it can hold, causing data to overflow into adjacent memory locations.",
+    "attack_explanation": "Attackers craft input that exceeds buffer capacity, overwriting adjacent memory. This can corrupt data, crash programs, or allow execution of malicious code. Stack-based and heap-based overflows are common variants. Attackers often inject shellcode to gain control of the program execution flow.",
+    "impact": "Successful buffer overflow exploits can lead to arbitrary code execution, privilege escalation, denial of service, and complete system compromise. They're particularly dangerous in system-level software.",
+    "mitigation": "Use safe programming practices, bounds checking, stack canaries, Address Space Layout Randomization (ASLR), and Data Execution Prevention (DEP). Use modern languages with built-in memory safety or static analysis tools to detect vulnerabilities."
+  }
+}
+

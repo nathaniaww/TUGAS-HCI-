@@ -1,0 +1,14 @@
+{
+  "id": 2,
+  "title": "SQL Injection Fundamentals",
+  "description": "Understand how SQL injection works and how attackers exploit database vulnerabilities.",
+  "difficulty": "Intermediate",
+  "tags": ["SQL Injection", "Database Security", "Web Security"],
+  "content": {
+    "introduction": "SQL Injection is a code injection technique that exploits security vulnerabilities in an application's database layer. It occurs when user input is directly concatenated into SQL queries.",
+    "attack_explanation": "Attackers inject malicious SQL code through input fields. If the application doesn't properly sanitize input, the injected SQL becomes part of the query, allowing attackers to read, modify, or delete database records. Common techniques include UNION attacks, Boolean-based blind, and time-based blind SQL injection.",
+    "impact": "SQL injection can result in unauthorized access to sensitive data, database manipulation, authentication bypass, and in severe cases, complete database compromise or server takeover.",
+    "mitigation": "Use parameterized queries (prepared statements), input validation, least privilege database accounts, and avoid dynamic SQL construction. Regularly update database software and use Web Application Firewalls (WAF)."
+  }
+}
+

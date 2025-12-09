@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberCo.Op - Cyber Security Learning Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🔒</span>
+                <span class="logo-text">CyberCo.Op</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link active">Articles</a></li>
+                <li><a href="/help" class="nav-link">Help</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <header class="page-header">
+            <h1>Cyber Security Learning Articles</h1>
+            <p class="subtitle">Learn and discuss cyber attacks and defense strategies</p>
+        </header>
+
+        <div class="controls-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search articles... (Press Ctrl+K)"
+                    aria-label="Search articles"
+                >
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <span class="keyboard-hint" title="Keyboard shortcut: Ctrl+K">Ctrl+K</span>
+            </div>
+
+            <div class="tags-filter">
+                <h3 class="filter-title">Filter by Topic:</h3>
+                <div class="tags-container" id="tagsContainer">
+                    <button class="tag-btn active" data-tag="all">All Topics</button>
+                    <!-- Tags will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading articles...</p>
+        </div>
+
+        <div class="articles-container" id="articlesContainer">
+            <!-- Articles will be populated by JavaScript -->
+        </div>
+
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <p>No articles found. Try adjusting your filters.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CyberCo.Op - Cyber Cooperative Learning Platform</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
+

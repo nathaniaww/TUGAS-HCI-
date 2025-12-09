@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Documentation - CyberCo.Op</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🔒</span>
+                <span class="logo-text">CyberCo.Op</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Articles</a></li>
+                <li><a href="/help" class="nav-link active">Help</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content help-page">
+        <header class="page-header">
+            <h1>Help & Documentation</h1>
+            <p class="subtitle">Learn how to use CyberCo.Op effectively</p>
+        </header>
+
+        <div class="help-content">
+            <section class="help-section">
+                <h2>📖 How to Read Articles</h2>
+                <p>Articles are organized by difficulty level (Beginner or Intermediate) and topics. Each article contains:</p>
+                <ul>
+                    <li><strong>Introduction:</strong> Overview of the cybersecurity topic</li>
+                    <li><strong>Attack Explanation:</strong> How the attack works in detail</li>
+                    <li><strong>Impact:</strong> Potential consequences of the attack</li>
+                    <li><strong>Basic Mitigation:</strong> Ways to prevent or defend against the attack</li>
+                </ul>
+                <p>Use the reading progress bar at the top to track your progress through each article.</p>
+            </section>
+
+            <section class="help-section">
+                <h2>🏷️ How to Use Tags</h2>
+                <p>Tags help you filter articles by specific topics:</p>
+                <ul>
+                    <li>Click on any tag button to filter articles by that topic</li>
+                    <li>Click "All Topics" to see all articles</li>
+                    <li>Active filters are highlighted in green</li>
+                    <li>You can combine tag filtering with search</li>
+                </ul>
+                <p>Common tags include: XSS, SQL Injection, Network Attack, Phishing, and more.</p>
+            </section>
+
+            <section class="help-section">
+                <h2>💬 How to Join Discussions</h2>
+                <p>Each article has its own discussion section where you can:</p>
+                <ul>
+                    <li><strong>Post Comments:</strong> Share your thoughts, questions, or insights</li>
+                    <li><strong>Edit Comments:</strong> Click the edit icon to modify your comment</li>
+                    <li><strong>Delete Comments:</strong> Remove your comment (with confirmation)</li>
+                </ul>
+                <p><strong>Tips:</strong></p>
+                <ul>
+                    <li>Comments cannot be empty - the submit button is disabled until you type something</li>
+                    <li>You can optionally provide your name, or post as "Anonymous"</li>
+                    <li>All comments are saved and visible to other users</li>
+                </ul>
+            </section>
+
+            <section class="help-section">
+                <h2>⌨️ Keyboard Shortcuts</h2>
+                <ul>
+                    <li><strong>Ctrl+K:</strong> Focus on the search box</li>
+                    <li><strong>Escape:</strong> Cancel actions or close dialogs</li>
+                </ul>
+            </section>
+
+            <section class="help-section">
+                <h2>🔍 Search Functionality</h2>
+                <p>Use the search box to find articles by title:</p>
+                <ul>
+                    <li>Type keywords to search</li>
+                    <li>Search works in real-time as you type</li>
+                    <li>You can combine search with tag filtering</li>
+                    <li>Press Ctrl+K to quickly focus the search box</li>
+                </ul>
+            </section>
+
+            <section class="help-section">
+                <h2>❓ Need More Help?</h2>
+                <p>If you have questions or encounter issues:</p>
+                <ul>
+                    <li>Check that your browser supports modern JavaScript</li>
+                    <li>Ensure you have a stable internet connection</li>
+                    <li>Try refreshing the page if something doesn't load</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="back-to-articles">
+            <a href="/" class="back-button">← Back to Articles</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CyberCo.Op - Cyber Cooperative Learning Platform</p>
+    </footer>
+</body>
+</html>
+

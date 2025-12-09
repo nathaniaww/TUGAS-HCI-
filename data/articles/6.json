@@ -1,0 +1,14 @@
+{
+  "id": 6,
+  "title": "Ransomware Attack Basics",
+  "description": "Understand how ransomware encrypts data, spreads, and how to reduce the impact.",
+  "difficulty": "Beginner",
+  "tags": ["Ransomware", "Malware", "Incident Response"],
+  "content": {
+    "introduction": "Ransomware is malware that encrypts files and demands payment (often in cryptocurrency) for decryption. It commonly arrives via phishing emails or exploited vulnerabilities.",
+    "attack_explanation": "After initial access, the malware executes, encrypts user and shared files, then drops ransom notes. Many families also exfiltrate data to increase pressure. Common entry vectors: malicious attachments, drive-by downloads, RDP brute force, and exploited VPN/web app flaws.",
+    "impact": "Operational downtime, data loss, reputational damage, and potential data breaches if files were exfiltrated. Recovery costs can include incident response, rebuilds, and potential regulatory fines.",
+    "mitigation": "Maintain offline and tested backups, patch systems promptly, enforce MFA on remote access, restrict RDP, apply least privilege, segment networks, and deploy EDR/AV with behavioral detection. Run tabletop exercises and have an incident response plan."
+  }
+}
+

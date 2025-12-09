@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "title": "Cross-Site Scripting (XSS) Attacks",
+  "description": "Learn how attackers inject malicious scripts into web applications and how to prevent them.",
+  "difficulty": "Beginner",
+  "tags": ["XSS", "Web Security", "JavaScript"],
+  "content": {
+    "introduction": "Cross-Site Scripting (XSS) is one of the most common web application vulnerabilities. It occurs when an attacker injects malicious scripts into web pages viewed by other users.",
+    "attack_explanation": "XSS attacks happen when user input is not properly sanitized. The malicious script executes in the victim's browser, allowing attackers to steal cookies, session tokens, or perform actions on behalf of the user. There are three main types: Reflected XSS, Stored XSS, and DOM-based XSS.",
+    "impact": "XSS can lead to session hijacking, identity theft, defacement of websites, and unauthorized access to user accounts. Attackers can steal sensitive information or redirect users to malicious sites.",
+    "mitigation": "Always validate and sanitize user input. Use Content Security Policy (CSP) headers, encode output properly, and implement proper output encoding. Use frameworks that automatically escape output."
+  }
+}
+

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ article.title }} - CyberCo.Op</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🔒</span>
+                <span class="logo-text">CyberCo.Op</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Articles</a></li>
+                <li><a href="/help" class="nav-link">Help</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content article-page">
+        <div class="article-header">
+            <a href="/" class="back-button" aria-label="Back to articles">
+                <span class="back-icon">←</span> Back to Articles
+            </a>
+            
+            <div class="reading-progress-container">
+                <div class="reading-progress-bar" id="readingProgress"></div>
+            </div>
+        </div>
+
+        <article class="article-content">
+            <header class="article-title-section">
+                <h1>{{ article.title }}</h1>
+                <div class="article-meta">
+                    <span class="difficulty-badge difficulty-{{ article.difficulty.lower() }}">
+                        {{ article.difficulty }}
+                    </span>
+                    <div class="article-tags">
+                        {% for tag in article.tags %}
+                        <span class="tag">{{ tag }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+            </header>
+
+            <div class="article-description">
+                <p>{{ article.description }}</p>
+            </div>
+
+            <div class="article-sections">
+                <section class="content-section">
+                    <h2>Introduction</h2>
+                    <p>{{ article.content.introduction }}</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Attack Explanation</h2>
+                    <p>{{ article.content.attack_explanation }}</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Impact</h2>
+                    <p>{{ article.content.impact }}</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Basic Mitigation</h2>
+                    <p>{{ article.content.mitigation }}</p>
+                </section>
+            </div>
+        </article>
+
+        <div class="discussion-section">
+            <h2 class="discussion-title">Discussion</h2>
+            <p class="discussion-subtitle">Share your thoughts and questions about this topic</p>
+
+            <form class="comment-form" id="commentForm">
+                <div class="form-group">
+                    <label for="username">Your Name (optional):</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        placeholder="Anonymous"
+                        class="form-input"
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="commentContent">Your Comment:</label>
+                    <textarea 
+                        id="commentContent" 
+                        name="content" 
+                        rows="4" 
+                        placeholder="Write your comment here..."
+                        class="form-textarea"
+                        required
+                    ></textarea>
+                    <div class="error-message" id="commentError" style="display: none;"></div>
+                </div>
+                <button 
+                    type="submit" 
+                    class="submit-btn" 
+                    id="submitBtn"
+                    disabled
+                >
+                    <span class="btn-text">Post Comment</span>
+                    <span class="btn-loader" style="display: none;"></span>
+                </button>
+            </form>
+
+            <div class="loading-indicator" id="commentsLoading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading comments...</p>
+            </div>
+
+            <div class="comments-container" id="commentsContainer">
+                <!-- Comments will be populated by JavaScript -->
+            </div>
+
+            <div class="empty-state" id="noComments" style="display: none;">
+                <p>No comments yet. Be the first to start the discussion!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 CyberCo.Op - Cyber Cooperative Learning Platform</p>
+    </footer>
+
+    <script>
+        const articleId = {{ article.id }};
+    </script>
+    <script src="{{ url_for('static', filename='js/article.js') }}"></script>
+</body>
+</html>
+

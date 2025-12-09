@@ -1,0 +1,14 @@
+{
+  "id": 4,
+  "title": "Phishing Attack Awareness",
+  "description": "Learn to identify and protect against phishing attempts that target users through deceptive emails and websites.",
+  "difficulty": "Beginner",
+  "tags": ["Phishing", "Social Engineering", "Email Security"],
+  "content": {
+    "introduction": "Phishing is a social engineering attack where attackers impersonate legitimate entities to trick users into revealing sensitive information or installing malware.",
+    "attack_explanation": "Attackers send deceptive emails or create fake websites that look legitimate. They create urgency or fear to prompt immediate action. Common tactics include fake login pages, malicious attachments, and spoofed sender addresses. Spear phishing targets specific individuals with personalized messages.",
+    "impact": "Phishing can result in credential theft, financial loss, malware infections, and unauthorized access to accounts. It's often the first step in larger attacks like ransomware or data breaches.",
+    "mitigation": "Verify sender authenticity, check URLs carefully, be cautious of urgent requests, use multi-factor authentication, and report suspicious emails. Organizations should implement email filtering, security awareness training, and DMARC policies."
+  }
+}
+

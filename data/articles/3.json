@@ -1,0 +1,14 @@
+{
+  "id": 3,
+  "title": "Network Packet Sniffing",
+  "description": "Explore how network traffic can be intercepted and analyzed, and methods to protect data in transit.",
+  "difficulty": "Intermediate",
+  "tags": ["Network Attack", "Network Security", "Encryption"],
+  "content": {
+    "introduction": "Packet sniffing involves capturing and analyzing network traffic. While it's a legitimate tool for network administrators, attackers use it to intercept unencrypted data.",
+    "attack_explanation": "Attackers use tools like Wireshark or tcpdump to capture packets on shared network segments. On unencrypted connections, they can read passwords, emails, and other sensitive information directly from the captured packets. Man-in-the-Middle (MITM) attacks often involve packet sniffing.",
+    "impact": "Unencrypted data transmission can lead to credential theft, sensitive information exposure, and privacy violations. Attackers can monitor user activities and steal authentication tokens.",
+    "mitigation": "Always use encrypted protocols (HTTPS, TLS/SSL) for sensitive communications. Implement VPNs for remote access, use certificate pinning, and avoid transmitting sensitive data over unencrypted channels. Network segmentation can also limit exposure."
+  }
+}
+
